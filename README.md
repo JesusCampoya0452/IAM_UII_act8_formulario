@@ -1,17 +1,4 @@
 # act8_frmcliente
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="936" height="1016" alt="image" src="https://github.com/user-attachments/assets/4725e065-d726-45b1-99e1-c798ffea08fa" />
+<img width="929" height="1014" alt="image" src="https://github.com/user-attachments/assets/7c17124e-70c7-4292-a1c7-85f76c2a4afa" />
+<img width="933" height="273" alt="image" src="https://github.com/user-attachments/assets/980ab111-88cc-406c-bdb5-5251b124527b" />
